@@ -1,5 +1,12 @@
 # AI Project Status Generator
 
+## Live Demo
+https://ai-project-status-generator.streamlit.app/
+
+## Application Preview
+
+![App Screenshot](screenshot.png)
+
 A simple AI-powered tool that converts raw project updates into an executive-ready status report.
 
 This application uses the OpenAI API to analyze project updates and generate:
